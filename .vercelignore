@@ -1,0 +1,11 @@
+.data/
+.env*
+.git/
+.agents/
+.codex/
+.aws/
+node_modules/
+test/
+aiven-ca.pem
+*.pem
+client_secret*.json

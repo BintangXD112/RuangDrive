@@ -1,0 +1,17 @@
+{
+  "name": "ruang-drive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "check": "node --check server.js && node --check api/router.js && node --check lib/handler.js && node --check lib/auth.js && node --check lib/store.js && node --check lib/postgres.js && node --check lib/drive.js && node --check public/app.js && node --check public/login.js",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

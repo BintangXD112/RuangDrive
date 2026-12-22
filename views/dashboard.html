@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101015">
+  <title>Ruang Drive</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <div class="layout">
+    <aside id="sidebar" aria-label="Navigasi utama">
+      <button class="brand" data-action="navigate" data-view="home">
+        <span class="brand-mark" data-icon="cloud"></span><span>ruang<span class="brand-period">.</span><small>DRIVE MANAGER</small></span>
+      </button>
+      <div class="sidebar-body">
+        <button class="primary sidebar-new" data-action="new" data-icon="plus">Buat baru</button>
+        <p class="nav-label">RUANG KERJA</p>
+        <nav class="nav-list" id="workspace-nav"></nav>
+        <div class="nav-heading"><p class="nav-label">AKUN GOOGLE</p><button class="icon-button" aria-label="Tambah akun" title="Tambah akun" data-action="connect" data-icon="plus"></button></div>
+        <nav class="nav-list" id="account-nav" aria-label="Akun Google"></nav>
+        <button class="nav-item manage-link" data-action="navigate" data-view="accounts" data-icon="settings">Kelola akun</button>
+      </div>
+      <div id="sidebar-footer"></div>
+    </aside>
+    <div class="workspace">
+      <button class="sidebar-backdrop" data-action="sidebar" aria-label="Tutup navigasi"></button>
+      <header class="topbar">
+        <button class="icon-button mobile-menu" data-icon="menu" data-action="sidebar" aria-label="Buka navigasi" aria-expanded="false"></button>
+        <label class="searchbox">
+          <span data-icon="search"></span><input type="search" id="search" placeholder="Cari file atau folder…" aria-label="Cari file dan folder di semua akun" maxlength="256">
+          <kbd id="search-shortcut">Ctrl K</kbd>
+        </label>
+        <div class="top-actions">
+          <button class="icon-button top-icon" data-action="refresh" data-icon="refresh" title="Muat ulang" aria-label="Muat ulang"></button>
+          <button class="avatar main-avatar" data-action="profile" aria-label="Akun Ruang Drive" aria-expanded="false">R</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1" aria-busy="true">
+        <div class="initial-load">Memuat Ruang Drive…</div>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="popover" class="popover" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

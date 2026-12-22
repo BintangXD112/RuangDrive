@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101015">
+  <title>Masuk ke Ruang Drive</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/login.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-picture" aria-label="Ruang Drive">
+      <div class="auth-brand"><img src="/favicon.svg" alt="" width="44" height="44"><strong>ruang<span class="brand-period">.</span></strong></div>
+      <h2>Semua Drive,<br>satu ruang.</h2>
+      <p>Kelola akun Google Drive Anda dari satu dasbor pribadi.</p>
+    </section>
+    <section class="auth-content" aria-labelledby="auth-title">
+      <h1 id="auth-title">Masuk atau buat akun</h1>
+      <p id="auth-detail">Masukkan alamat email yang bisa Anda akses. Kami akan mengirim kode verifikasi untuk melanjutkan.</p>
+      <form id="email-form">
+        <label class="field">Alamat email
+          <input type="email" id="email" name="email" required autocomplete="email" maxlength="254" placeholder="nama@contoh.com">
+        </label>
+        <button type="submit" class="primary">Kirim kode</button>
+      </form>
+      <form id="code-form" hidden>
+        <label class="field">Kode verifikasi
+          <input type="text" name="code" required inputmode="numeric" autocomplete="one-time-code" minlength="8" maxlength="8" pattern="[0-9]{8}" placeholder="8 digit">
+        </label>
+        <button type="submit" class="primary">Verifikasi dan masuk</button>
+        <div class="auth-links">
+          <button type="button" id="edit-email" class="quiet small">Ubah email</button>
+          <button type="button" id="send-again" class="quiet small">Kirim ulang kode</button>
+        </div>
+      </form>
+      <p class="form-error" id="auth-error" role="alert" hidden></p>
+      <p class="auth-caption">Akun baru dibuat setelah alamat email berhasil diverifikasi.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.data/
+node_modules/
+.vercel/
+aiven-ca.pem
+*.pem
+client_secret*.json
+
+.vercel
+.env*
